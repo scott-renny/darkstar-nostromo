@@ -34,3 +34,7 @@ Scope: targeted static source review of backend, frontend, installer, service, p
 4. Select deployment host, verify recovery and obtain deployment acceptance.
 
 No production installation before these gates pass.
+
+## Security telemetry extension (2026-12-14)
+
+Retain existing Wazuh integration direction. Evaluate read-only Suricata event visibility only after verifying runtime, sensor coverage and a demonstrated visibility gap. Reuse existing collectors and normalized events; avoid duplicating SIEM, threat intelligence or detection engines. Distinguish stale, unavailable, synthetic and live data. Validate privacy, authentication, least privilege and failure handling before deployment. Sigma/YARA validation belongs to ARES; no new NOSTROMO service or external intelligence dependency is approved.
