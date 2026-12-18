@@ -38,3 +38,7 @@ No production installation before these gates pass.
 ## Security telemetry extension (2026-12-14)
 
 Retain existing Wazuh integration direction. Evaluate read-only Suricata event visibility only after verifying runtime, sensor coverage and a demonstrated visibility gap. Reuse existing collectors and normalized events; avoid duplicating SIEM, threat intelligence or detection engines. Distinguish stale, unavailable, synthetic and live data. Validate privacy, authentication, least privilege and failure handling before deployment. Sigma/YARA validation belongs to ARES; no new NOSTROMO service or external intelligence dependency is approved.
+
+## AI-assisted SOC boundary (2026-12-17)
+
+[Planned cross-workstream integration](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md): NOSTROMO retains read-only network/security visibility where justified; consume only authorized normalized event references if needed after modernization gates. No separate AI analysis service, duplicated SIEM, SOAR, or case management. Never render untrusted model text as executable markup or permit model-driven DNS changes. No new acceptance or scope expansion.
